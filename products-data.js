@@ -4,7 +4,7 @@
 const AZETA_CATEGORIES = [
   { id: 'couverture', label: 'Couverture Bars', anchor: 'cat-couverture',
     intro: "Couverture chocolate is made with a high percentage of cocoa butter and refined to an exceptionally fine consistency. Every Azeta bar begins with the same traceable, single origin Anamalai cacao, yet each is crafted into a distinct expression of its origin." },
-  { id: 'cacao', label: 'Cacao Products', anchor: 'cat-cacao',
+  { id: 'cacao', label: 'Cocoa Products', anchor: 'cat-cacao',
     intro: "Cacao is the raw, unprocessed version of cocoa, rich in nutrients such as iron, magnesium, zinc, and amino acids. Every Azeta cacao product comes from the same traceable Anamalai beans, processed in house without additives." },
   { id: 'coatings', label: 'Coated Snacks', anchor: 'cat-coatings',
     intro: "Premium nuts and fruits enrobed in Azeta's own single origin chocolate, the same traceable cacao, now in a snackable form. Each coating is done in house for consistency and quality control." },
@@ -17,7 +17,7 @@ const AZETA_PRODUCTS = [
   {
     id: 'bar-45', category: 'couverture',
     img: 'images/bar-45.jpeg', alt: 'Azeta 45% Dark Couverture label',
-    name: 'Balanced Sweetness', badge: '45% Dark', qty: '500g min.',
+    name: '45% Dark Couverture', badge: '45% Dark', qty: '500g min.',
     tag: 'Clean melt, gentle cocoa',
     desc: 'Low bitterness, elevated sweetness, excellent melt which is ideal for glazing, enrobing and applications that call for clean sweetness without intensity.',
     ingredients: 'Cocoa nibs · Cocoa butter · Cane sugar',
@@ -26,7 +26,7 @@ const AZETA_PRODUCTS = [
   {
     id: 'bar-55', category: 'couverture',
     img: 'images/bar-55.jpeg', alt: 'Azeta 55% Dark Couverture label',
-    name: 'Balanced Cocoa', badge: '55% Dark', qty: '500g min.',
+    name: '55% Dark Couverture', badge: '55% Dark', qty: '500g min.',
     tag: 'Professional precision',
     desc: 'Well balanced dark couverture with pronounced cocoa notes and controlled bitterness which gives a smooth, versatile everyday choice for ganache and moulding.',
     ingredients: 'Cocoa nibs · Cocoa butter · Cane sugar',
@@ -35,7 +35,7 @@ const AZETA_PRODUCTS = [
   {
     id: 'bar-70', category: 'couverture',
     img: 'images/bar-70.jpeg', alt: 'Azeta 70% Dark Couverture label',
-    name: 'Intense Cocoa', badge: '70% Dark', qty: '500g min.',
+    name: '70% Dark Couverture', badge: '70% Dark', qty: '500g min.',
     tag: 'Refined bitterness',
     desc: 'Bold cocoa character, restrained sweetness, clean bitterness and strong aroma which is ideal for ganache, pastry fillings, and flavour forward desserts.',
     ingredients: 'Cocoa nibs · Cocoa butter · Cane sugar',
@@ -44,7 +44,7 @@ const AZETA_PRODUCTS = [
   {
     id: 'bar-85', category: 'couverture',
     img: 'images/bar-85.jpeg', alt: 'Azeta 85% Dark Couverture label',
-    name: 'Maximum Cocoa', badge: '85% Dark', qty: '500g min.',
+    name: '85% Dark Couverture', badge: '85% Dark', qty: '500g min.',
     tag: 'Pure expression',
     desc: 'High intensity dark couverture with deep cocoa notes, minimal sweetness, and firm bitterness which gives a clean finish for maximum cocoa impact.',
     ingredients: 'Cocoa nibs · Cocoa butter · Cane sugar',
@@ -53,7 +53,7 @@ const AZETA_PRODUCTS = [
   {
     id: 'bar-35milk', category: 'couverture',
     img: 'images/bar-35milk.jpeg', alt: 'Azeta 35% Milk Couverture label',
-    name: 'Creamy Milk', badge: '35% Milk', qty: '500g min.',
+    name: '35%  Milk Couverture', badge: '35% Milk', qty: '500g min.',
     tag: 'Smooth, gentle melt',
     desc: 'Pronounced dairy notes and gentle cocoa flavour. High fluidity and a creamy melt make it ideal for moulding and soft centre fillings.',
     ingredients: 'Cocoa nibs · Cocoa butter · Cane sugar · Milk powder',
@@ -62,7 +62,7 @@ const AZETA_PRODUCTS = [
   {
     id: 'bar-45milk', category: 'couverture',
     img: 'images/bar-45milk.jpeg', alt: 'Azeta 45% Milk Couverture label',
-    name: 'Cocoa-Forward Milk', badge: '45% Milk', qty: '500g min.',
+    name: '45% Milk Couverture', badge: '45% Milk', qty: '500g min.',
     tag: 'Refined balance',
     desc: 'Reduced sweetness and subtle caramel notes with a smooth melt which is ideal for premium pastries, ganache, and refined milk chocolate work.',
     ingredients: 'Cocoa nibs · Cocoa butter · Cane sugar · Milk powder',
