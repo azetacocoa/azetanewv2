@@ -1,5 +1,5 @@
 /* Azeta — shared product catalogue
-   Used by azeta.html (product grid) and product.html (detail template) */
+   Used by index.html (product grid) and product.html (detail template) */
 
 const AZETA_CATEGORIES = [
   { id: 'couverture', label: 'Couverture Bars', anchor: 'cat-couverture',
